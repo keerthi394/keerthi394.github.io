@@ -1,26 +1,77 @@
-body {
-  font-family: Arial, sans-serif;
+* {
   margin: 0;
   padding: 0;
-  background: #0f172a;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #020617, #020617);
   color: #e5e7eb;
+  line-height: 1.6;
 }
 
-header {
+/* HEADER */
+.hero {
   text-align: center;
-  padding: 40px;
-  background: #020617;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #020617, #020617);
 }
 
-section {
-  padding: 30px;
-}
-
-h1, h2 {
+.hero h1 {
+  font-size: 3rem;
   color: #38bdf8;
+  margin-bottom: 10px;
 }
 
-a {
+.hero p {
+  font-size: 1.2rem;
+  color: #cbd5f5;
+}
+
+.links a {
+  margin: 0 10px;
   color: #22d3ee;
   text-decoration: none;
+  font-weight: 600;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
+
+/* SECTIONS */
+section {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #020617;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+section h2 {
+  color: #38bdf8;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+section h3 {
+  margin-top: 20px;
+  color: #22d3ee;
+}
+
+ul {
+  margin-left: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #94a3b8;
 }
