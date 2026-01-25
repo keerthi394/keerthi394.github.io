@@ -11,7 +11,7 @@ body {
   line-height: 1.7;
 }
 
-/* HERO */
+/* HEADER */
 .hero {
   text-align: center;
   padding: 90px 20px;
@@ -35,7 +35,7 @@ body {
   text-decoration: none;
 }
 
-/* CARD SECTIONS */
+/* CARD */
 .card {
   max-width: 950px;
   margin: 50px auto;
@@ -44,11 +44,6 @@ body {
   border-left: 6px solid #38bdf8;
   border-radius: 18px;
   box-shadow: 0 15px 40px rgba(0, 0, 0, 0.7);
-}
-
-.card:hover {
-  transform: translateY(-6px);
-  transition: 0.3s ease;
 }
 
 .card h2 {
