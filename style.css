@@ -6,72 +6,96 @@
 
 body {
   font-family: "Segoe UI", Arial, sans-serif;
-  background: linear-gradient(135deg, #020617, #020617);
+  background: linear-gradient(135deg, #020617, #000);
   color: #e5e7eb;
-  line-height: 1.6;
+  line-height: 1.7;
 }
 
-/* HEADER */
+/* HERO */
 .hero {
   text-align: center;
-  padding: 80px 20px;
-  background: linear-gradient(135deg, #020617, #020617);
+  padding: 90px 20px;
 }
 
 .hero h1 {
-  font-size: 3rem;
+  font-size: 3.2rem;
   color: #38bdf8;
-  margin-bottom: 10px;
 }
 
 .hero p {
+  margin-top: 10px;
   font-size: 1.2rem;
   color: #cbd5f5;
 }
 
 .links a {
-  margin: 0 10px;
+  margin: 0 12px;
   color: #22d3ee;
-  text-decoration: none;
   font-weight: 600;
+  text-decoration: none;
 }
 
-.links a:hover {
-  text-decoration: underline;
-}
-
-/* SECTIONS */
-section {
-  max-width: 900px;
-  margin: 40px auto;
-  padding: 30px;
+/* CARD SECTIONS */
+.card {
+  max-width: 950px;
+  margin: 50px auto;
+  padding: 35px;
   background: #020617;
-  border-radius: 12px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  border-left: 6px solid #38bdf8;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.7);
 }
 
-section h2 {
+.card:hover {
+  transform: translateY(-6px);
+  transition: 0.3s ease;
+}
+
+.card h2 {
   color: #38bdf8;
   margin-bottom: 20px;
-  font-size: 1.8rem;
 }
 
-section h3 {
-  margin-top: 20px;
+.item {
+  margin-bottom: 20px;
+}
+
+.item h3 {
   color: #22d3ee;
+  margin-bottom: 6px;
 }
 
 ul {
-  margin-left: 20px;
+  margin-left: 22px;
 }
 
 li {
   margin-bottom: 8px;
 }
 
+/* SKILLS GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.grid span {
+  background: #0f172a;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid #1e293b;
+}
+
+/* CERTIFICATIONS */
+.cert-list {
+  columns: 2;
+}
+
 /* FOOTER */
 footer {
   text-align: center;
-  padding: 20px;
+  padding: 30px;
   color: #94a3b8;
 }
